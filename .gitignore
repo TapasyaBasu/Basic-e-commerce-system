@@ -1,0 +1,8 @@
+# Compiled binaries
+*.exe
+*.o
+*.obj
+
+# Local database files
+products.txt
+orders.txt
